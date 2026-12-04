@@ -8590,7 +8590,6 @@
             "rapidconnect.com",
             "http://payments-exchange.fiservapps.com",
             "blog.playtronics.com",
-            "gestaodeacesso.fiserv.com.br",
             "gestaodeacesso-uat.fiserv.com.br",
             "http://corpbillpay-test.arvest.com",
             "http://cwsb40-cert.checkfreeweb.com",
@@ -9405,7 +9404,8 @@
             "http://ctznsbank.onlinebank.com",
             "http://crownbank.onlinebank.com",
             "http://nbtbank.onlinebank.com",
-            "http://neighborsfcu.architect-cert.fiservapps.com"
+            "http://neighborsfcu.architect-cert.fiservapps.com",
+            "http://neighborsfcu.onlinebank.com"
         ]
     },
     "pfizer": {
@@ -13308,7 +13308,6 @@
             "portal-cr03.abilityplatform02.abb.com.cn",
             "portal-cr04.abilityplatform02.abb.com.cn",
             "portal.backoffice.buildings-maintenance.abb.com.cn",
-            "portal.buildings-maintenance.abb.com.cn",
             "powertrain.abb.com.cn",
             "powertrain.smartsensor.abb.com.cn",
             "pre-prod.sitemanager.ability.abb.com.cn",
@@ -13473,7 +13472,6 @@
             "de.smartcampus.abb.com",
             "dem037781.de.abb.com",
             "digital-safety-assessment.in.abb.com",
-            "dima.abb.com",
             "discountguidance.robotics.abb.com",
             "disha-bms.in.abb.com",
             "distribution-automation-metrics.abb.com",
@@ -13779,7 +13777,6 @@
             "motion.access.abb.com",
             "motionupskill.abb.com",
             "motor-inspection-service.motion.abb.com",
-            "motorizer.abb.com",
             "motormate.abb.com",
             "motors-cmms.pl.abb.com",
             "motors-ecocalculator.it.abb.com",
@@ -13884,7 +13881,6 @@
             "performance-optimization.ventilation.ability.abb.com",
             "pges-168-62-184-185.e.abb.com",
             "ph.inside.abb.com",
-            "pi.industrysolutions-ims.abb.com",
             "pilot.genix.abb.com",
             "pilot1.genix.abb.com",
             "pilot2.genix.abb.com",
@@ -13926,7 +13922,11 @@
             "ra-workitem.cloudintegration.abb.com",
             "rab-eu.rap.abb.com",
             "raise-remoteassistance.abb.com",
-            "rancher.electrificationtools.abb.com"
+            "rancher.electrificationtools.abb.com",
+            "rbook.abb.com",
+            "rdp.oms.abb.com",
+            "re460monitoring.traction.abb.com",
+            "receiver.remotemonitoring.drives.abb.com"
         ]
     },
     "zabbix": {
@@ -16555,9 +16555,16 @@
             "allegrodevelopment.info",
             "allegrodevelopment.net",
             "issue-management.iontrading.com",
-            "*.selerityinc.com",
-            "anti-corruption.com",
             "qmastor.com",
+            "*.anti-corruption.com",
+            "openlink.cloud",
+            "*.splittypay.com",
+            "*.timgroup.com",
+            "*.lab49.com",
+            "anti-corruption.com",
+            "*.selerityinc.com",
+            "filingsexpert.com",
+            "lego.spaziodati.eu",
             "avcjkorea.com",
             "iongroup.com",
             "*.cedacri.com",
@@ -16568,20 +16575,20 @@
             "inframationnews.com",
             "xtractresearch.com",
             "*.debtwire.com",
-            "*.dealreporter.com",
-            "*.inframationgroup.com",
-            "mergermarket.com",
             "*.pelawreport.com",
-            "*.unquote.com",
-            "*.acurisstudios.com",
+            "*.dealreporter.com",
+            "mergermarket.com",
+            "*.inframationgroup.com",
             "*.hflawreport.com",
             "unquote.com",
+            "*.unquote.com",
+            "*.acurisstudios.com",
             "*.openlinkcloud.com",
             "cslawreport.com",
             "pelawreport.com",
+            "*.openlink.cloud",
             "backstopsolutions.com",
             "hflawreport.com",
-            "*.openlink.cloud",
             "ai-u.spaziodati.eu",
             "ai.spaziodati.eu",
             "alerts.spaziodati.eu",
@@ -16664,14 +16671,7 @@
             "kafkahq.spaziodati.eu",
             "l.spaziodati.eu",
             "langfuse.spaziodati.eu",
-            "lighthouse.spaziodati.eu",
-            "litellm.spaziodati.eu",
-            "llm-webui.spaziodati.eu",
-            "lume-api.spaziodati.eu",
-            "lume-mcp.spaziodati.eu",
-            "lume-ui.spaziodati.eu",
-            "mail.spaziodati.eu",
-            "mailpit.spaziodati.eu"
+            "lighthouse.spaziodati.eu"
         ]
     },
     "wallet_on_telegram": {
@@ -22069,5 +22069,32 @@
     "anthropic-model-safety": {
         "name": "Anthropic Model Safety",
         "scopes": []
+    },
+    "spacexsi": {
+        "name": "X / xAI",
+        "scopes": [
+            "*.vine.co",
+            "t.co",
+            "chat.x.com",
+            "*.twimg.com",
+            "*.twitter.com",
+            "spacexsi.com",
+            "x.ai",
+            "console.x.ai",
+            "authenticator.cursor.sh",
+            "console.x.com",
+            "*.x.ai",
+            "cursor.sh",
+            "xadsacademy.com",
+            "x.com",
+            "*.grok.com",
+            "grok.com",
+            "accounts.x.ai",
+            "*.x.com",
+            "cursor.com",
+            "money.x.com",
+            "grokipedia.com",
+            "pscp.tv"
+        ]
     }
 }
